@@ -61,7 +61,7 @@ Example route point XML structure:
 ```
 
 ### 1.4 Waypoint Parsing
-Waypoints are parsed from `<wpt>` tags into `WayPoint` objects with fields `name`, `lat`, `lon`, `ele`, `type`, and `desc`. First/last waypoints or types matching `start` and `end` are highlighted in companion previews and watch summaries.
+Waypoints are parsed from `<wpt>` tags into `WayPoint` objects with fields `name`, `lat`, `lon`, `ele`, `type`, and `desc`. Waypoints whose `type` or `name` matches `from`/`start` (isStart) or `to`/`end`/`goal`/`finish` (isEnd) are highlighted in companion previews and watch summaries.
 
 ---
 

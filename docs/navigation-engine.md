@@ -21,7 +21,7 @@ From the matched trackpoint index, the engine calculates:
 - Off-Route Distance: Distance in meters from the raw GPS coordinate to the closest matched trackpoint.
 - Distance Traveled: The precomputed cumulative track distance stored at the matched trackpoint.
 - Distance Remaining: Total route distance minus distance traveled, clamped to a minimum of 0.0 m.
-- Distance to Next Cue: First turn cue whose trackpoint offset is greater than the current index; distance = `nextCue.distanceFromStartMeters - distanceTraveled`.
+- Distance to Next Cue: First turn cue whose trackpoint offset is greater than the current index; distance = `max(0.0, nextCue.distanceFromStartMeters - distanceTraveled)`.
 
 ---
 
