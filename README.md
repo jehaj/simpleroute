@@ -30,11 +30,11 @@ The watch app runs as a foreground service, so hopefully you can also run basic 
 
 | Watch: Stats | Watch: Elevation & Start |
 | :---: | :---: |
-| ![Watch Route Stats](assets/Screenshot_20261014_125300_simpleroute.png) | ![Watch Elevation Profile](assets/Screenshot_20261014_125303_simpleroute.png) |
+| ![Watch Route Stats](assets/Screenshot_20261014_125313_simpleroute.png) | ![Watch Elevation Profile](assets/Screenshot_20261014_125303_simpleroute.png) |
 
 | Watch: Map Preview | Mobile App: Route Overview |
 | :---: | :---: |
-| ![Watch Map Preview](assets/Screenshot_20261014_125313_simpleroute.png) | ![Mobile Route Overview](assets/Screenshot_20261014_125345_SimpleRoute.jpg) |
+| ![Watch Map Preview](assets/Screenshot_20261014_125300_simpleroute.png) | ![Mobile Route Overview](assets/Screenshot_20261014_125345_SimpleRoute.jpg) |
 
 ## Installation
 
